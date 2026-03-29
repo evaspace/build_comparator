@@ -1,0 +1,9 @@
+# Environnements Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Fichiers générés et données système locales
+pc_blueprint.json
+scanner_errors.log

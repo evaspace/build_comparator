@@ -1,0 +1,12 @@
+:80 {
+    root * /srv
+    file_server
+    encode gzip zstd
+    
+    # Sécurisation basique des headers pour la production
+    header {
+        X-Content-Type-Options nosniff
+        X-Frame-Options DENY
+        Referrer-Policy no-referrer-when-downgrade
+    }
+}

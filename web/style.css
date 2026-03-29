@@ -1,0 +1,151 @@
+:root {
+    /* Palette Tech-Noir inspirée par l'image_0.png */
+    --bg-main: #0b0e14; /* Noir profond de l'espace */
+    --bg-card: #1a1f29; /* Gris acier brossé profond */
+    --bg-header: #141820; /* Gris intermédiaire */
+    --text-main: #e0e0e0; /* Gris clair métallique */
+    --text-sub: #a0a0a0; /* Gris moyen */
+    --accent-primary: #ff8a00; /* Ambre/Orange lumineux (Puissance Active) */
+    --accent-secondary: #00d4ff; /* Bleu Cyan technique (Froid/Technologique) */
+    --border-color: #2d3545; /* Gris moyen métallique */
+    
+    --font-heading: 'Orbitron', sans-serif;
+    --font-body: 'Inter', sans-serif;
+    --shadow-card: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    font-family: var(--font-body);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+h1, h2, h3 { font-family: var(--font-heading); margin: 0; }
+
+.hidden { display: none !important; }
+
+/* Header */
+header {
+    background-color: var(--bg-header);
+    padding: 1rem 2rem;
+    border-bottom: 2px solid var(--border-color);
+    box-shadow: var(--shadow-card);
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.logo { width: 50px; height: 50px; }
+
+h1 { color: var(--accent-secondary); font-size: 1.5rem; text-transform: uppercase; letter-spacing: 1px; }
+
+/* Main */
+main { padding: 2rem; }
+
+/* Zone de Chargement */
+#loading-zone {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    margin-top: 5rem;
+}
+
+.upload-area {
+    background-color: var(--bg-card);
+    border: 3px dashed var(--border-color);
+    border-radius: 8px;
+    padding: 3rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.upload-area:hover, .upload-area.dragover {
+    border-color: var(--accent-secondary);
+    background-color: rgba(0, 212, 255, 0.05);
+}
+
+.upload-area h3 { color: var(--text-sub); margin-bottom: 1rem; }
+.upload-area p { color: var(--text-sub); font-size: 0.9rem; }
+
+/* Boutons */
+.btn {
+    border-radius: 4px;
+    padding: 0.7rem 1.5rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-cyan {
+    background-color: var(--accent-secondary);
+    color: var(--bg-main);
+}
+
+.btn-cyan:hover { background-color: #00bfeb; }
+
+/* Zone des Résultats */
+.results-zone {
+    display: grid;
+    grid-template-columns: 200px 1fr 1fr;
+    gap: 1rem;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+/* Cartes et Éléments de Comparaison */
+.spec-label-col, .pc-data-col { display: flex; flex-direction: column; gap: 1rem; }
+
+.spec-category-label {
+    grid-column: 1 / -1;
+    color: var(--accent-secondary);
+    font-family: var(--font-heading);
+    border-left: 5px solid var(--accent-secondary);
+    padding-left: 1rem;
+    font-size: 1.2rem;
+    margin-top: 1.5rem;
+}
+
+.compare-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    padding: 1.5rem;
+    box-shadow: var(--shadow-card);
+}
+
+/* Évidence (L'intelligence métier) */
+.highlight-win { color: var(--accent-primary) !important; font-weight: bold; }
+
+/* Graphiques de disques */
+.disk-usage-bar-container {
+    background-color: #333;
+    border-radius: 4px;
+    height: 10px;
+    overflow: hidden;
+    margin-top: 0.5rem;
+}
+
+.disk-usage-bar {
+    height: 100%;
+    border-radius: 4px;
+}
+
+/* Thèmes de couleur pour les disques */
+.disk-usage-bar-cyan { background-color: var(--accent-secondary); }
+.disk-usage-bar-ambre { background-color: var(--accent-primary); }
+
+/* Footer */
+footer {
+    text-align: center;
+    color: var(--text-sub);
+    padding: 1.5rem;
+    font-size: 0.85rem;
+    margin-top: 3rem;
+}

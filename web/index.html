@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC INFRA SCANNER - Comparison Engine</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="compare.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <svg class="logo" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="45" stroke="#00d4ff" stroke-width="2" fill="none" opacity="0.3"/>
+                <path d="M50 10 L60 40 L90 50 L60 60 L50 90 L40 60 L10 50 L40 40 Z" fill="#00d4ff"/>
+                <circle cx="50" cy="50" r="10" fill="#00ff9d"/>
+            </svg>
+            <h1>PC INFRA SCANNER - Comparison Engine</h1>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section id="loading-zone">
+            <div class="upload-area" id="upload-a">
+                <h3>CHARGER PC A</h3>
+                <p>Glissez-déposez `pc_blueprint.json` (Machine 1)</p>
+                <input type="file" id="file-a" accept=".json" hidden>
+                <button class="btn btn-cyan">Choisir Fichier A</button>
+            </div>
+            <div class="upload-area" id="upload-b">
+                <h3>CHARGER PC B</h3>
+                <p>Glissez-déposez `pc_blueprint.json` (Machine 2)</p>
+                <input type="file" id="file-b" accept=".json" hidden>
+                <button class="btn btn-cyan">Choisir Fichier B</button>
+            </div>
+        </section>
+
+        <section id="results-zone" class="results-zone hidden">
+            </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - PC Infra-Scanner / Engine V1.0 - Comparé le : <span id="comparison-time">...</span></p>
+    </footer>
+</body>
+</html>
